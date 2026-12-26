@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300"><rect width="1200" height="300" fill="#0b1220"/><text x="40" y="48" fill="#f5c86b" font-family="sans-serif" font-size="26" font-weight="bold">OrbitPay: evaluate before signing</text>
+<rect x="40" y="90" width="257" height="150" rx="18" fill="#14532d"/><text x="168" y="140" fill="#fff" font-family="sans-serif" font-size="19" font-weight="bold" text-anchor="middle">Agent intent</text>
+<text x="168" y="172" fill="#e8eef7" font-family="sans-serif" font-size="15" text-anchor="middle">payee · amount</text>
+<text x="168" y="196" fill="#e8eef7" font-family="sans-serif" font-size="15" text-anchor="middle">purpose · invoice</text>
+<text x="312" y="172" fill="#f5c86b" font-size="26" text-anchor="middle">→</text>
+<rect x="327" y="90" width="257" height="150" rx="18" fill="#7c2d12"/><text x="455" y="140" fill="#fff" font-family="sans-serif" font-size="19" font-weight="bold" text-anchor="middle">Owner policy</text>
+<text x="455" y="172" fill="#e8eef7" font-family="sans-serif" font-size="15" text-anchor="middle">caps · allowlist</text>
+<text x="455" y="196" fill="#e8eef7" font-family="sans-serif" font-size="15" text-anchor="middle">kill switch</text>
+<text x="599" y="172" fill="#f5c86b" font-size="26" text-anchor="middle">→</text>
+<rect x="614" y="90" width="257" height="150" rx="18" fill="#1e3a5f"/><text x="742" y="140" fill="#fff" font-family="sans-serif" font-size="19" font-weight="bold" text-anchor="middle">Bind + settle</text>
+<text x="742" y="172" fill="#e8eef7" font-family="sans-serif" font-size="15" text-anchor="middle">sha256 intent hash</text>
+<text x="742" y="196" fill="#e8eef7" font-family="sans-serif" font-size="15" text-anchor="middle">in memo · testnet</text>
+<text x="886" y="172" fill="#f5c86b" font-size="26" text-anchor="middle">→</text>
+<rect x="901" y="90" width="257" height="150" rx="18" fill="#4c1d95"/><text x="1029" y="140" fill="#fff" font-family="sans-serif" font-size="19" font-weight="bold" text-anchor="middle">Receipt</text>
+<text x="1029" y="172" fill="#e8eef7" font-family="sans-serif" font-size="15" text-anchor="middle">salted commitments</text>
+<text x="1029" y="196" fill="#e8eef7" font-family="sans-serif" font-size="15" text-anchor="middle">selective disclosure</text>
+</svg>
