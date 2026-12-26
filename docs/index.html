@@ -1,0 +1,32 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Guardrails Before Grants — Capped Delegation for AI Agent Payments</title>
+<meta name="description" content="Interledger Call for Papers abstract package: capped delegation for AI agent payments on open, interoperable networks. Evidence from OrbitPay.">
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:Georgia,serif;background:#0b1220;color:#e8eef7;line-height:1.65}
+.wrap{max-width:860px;margin:auto;padding:28px 20px 70px}img.logo{width:180px;height:180px;object-fit:cover;border-radius:36px;box-shadow:0 18px 50px #0009}
+h1{font-size:clamp(30px,6vw,52px);line-height:1.12;margin:22px 0 10px}h2{color:#f5c86b;margin-top:38px}
+.sub{color:#aebdd2;font-size:18px}.card{background:#111c30;border:1px solid #24344f;border-radius:18px;padding:20px;margin:16px 0}
+a{color:#7dd3fc}table{width:100%;border-collapse:collapse;font-size:15px}td,th{border-bottom:1px solid #24344f;padding:9px;text-align:left}
+.pill{display:inline-block;background:#1e3a5f;border-radius:999px;padding:5px 12px;margin:3px;font-family:sans-serif;font-size:13px}
+small{color:#93a5bd}@media(max-width:600px){table{font-size:13px}}
+</style></head><body><div class="wrap">
+<img class="logo" src="logo.png" alt="Glossy orb with orbiting ring through a shield gate">
+<p><span class="pill">Interledger Call for Papers</span><span class="pill">$5,000 / paper</span><span class="pill">Deadline 17 Jan 2027</span></p>
+<h1>Guardrails Before Grants</h1>
+<p class="sub">Capped delegation for AI agent payments on open, interoperable payment networks — by Agung Premana, independent practitioner-researcher, Indonesia.</p>
+<div class="card"><strong>Question:</strong> agents can pay — who says how much, to whom, for what, and how does the owner stop it?<br>
+<strong>Answer:</strong> Open Payments grant <code>limits</code> + <code>interval</code> already cap <em>how much per period</em>. Agent safety also needs allowlists, purpose binding, per-transaction ceilings, a kill switch, and selective-disclosure receipts — proposed here as a minimal capped-delegation profile.</div>
+<h2>Evidence (honest)</h2>
+<table><tr><th>Step</th><th>Result</th></tr>
+<tr><td>Pay vendor 5 XLM — API credits</td><td>✅ Settled, ledger 6432239, memo binding verified</td></tr>
+<tr><td>Pay 40 XLM / non-allowlisted / kill switch on</td><td>⛔ Denied before signing</td></tr>
+<tr><td>Pay vendor 12.5 XLM — dataset licence</td><td>✅ Settled, ledger 6432240</td></tr>
+<tr><td>Pay 20 XLM over daily cap</td><td>⛔ <code>DAILY_CAP</code> — never signed</td></tr></table>
+<p><small>OrbitPay testnet evidence, re-verified 26 Dec 2026. Traction: 0 production users, 0 mainnet volume. Mechanism, not adoption.</small></p>
+<h2>Package</h2>
+<p>Abstract 1,191 words · full paper draft · cover letter · author CV · submission draft — in the public repo.</p>
+<p><a href="https://github.com/agungvg/interledger-agent-payments-paper">GitHub repo</a> · <a href="https://github.com/agungvg/orbitpay-agent">OrbitPay prototype</a> · <a href="https://orbitpay-agent.vercel.app">OrbitPay demo</a> · <a href="https://www.interledger.org/grant/call-for-papers/">Official Call for Papers</a></p>
+<h2>Why Indonesia</h2>
+<p>About 1.3 billion adults lack a financial account (Global Findex 2025); Indonesia is among the eight economies concentrating half of them. If agents spend only inside closed platforms, delegation widens the gap. On open rails with guardrails, a warung owner or creator can delegate routine payments without surrendering control.</p>
+<p><small>Not yet submitted — submission via Submittable before 17 Jan 2027, 23:59 ET, on author's confirmation.</small></p>
+</div></body></html>
